@@ -1,1 +1,0 @@
-Pacman is an arcade game that was presented in the 80's by Namco. It is one of the most populars and it is present even  today. From that game we can find a lot of games that are secuels or derivates of this character.
