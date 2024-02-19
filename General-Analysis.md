@@ -16,7 +16,9 @@ Marvin's Maze (1983)
 # Technical profile: the hardware (GPU, memory), original resolution, fps, etc.
 ## Hardware
 Main CPU: Z80
+
 Sound chip: Custom 3 channel 4-bit WSG
+
 Video resolution: 256 x 224
 
 # History of the game: Original creators, release date, hardware, history of versions, etc.
