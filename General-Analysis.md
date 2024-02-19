@@ -21,7 +21,7 @@ Sound chip: Custom 3 channel 4-bit WSG
 
 Video resolution: 256 x 224
 
-##Original resolution
+## Original resolution
 
 256 x 224
 
