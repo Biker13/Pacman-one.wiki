@@ -1,1 +1,1 @@
-Welcome to the Pcaman-one wiki!
+Welcome to the Pacman-one wiki!
