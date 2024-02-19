@@ -8,7 +8,7 @@ Iker Salas Gallardo  Github account: ikersgallardo@gmail.com / iker.Salas@estudi
 
 Ana Alcazar Cobo Github account: ana.alcazar@estudiantat.upc.edu
 
-https://trello.com/b/d0fPvS2W/zyal-project-ipacman[Trello ]
+https://trello.com/b/d0fPvS2W/zyal-project-ipacman[Trello Link]
 
 # The index of sections (right bar does not count).
 1. https://github.com/Biker13/Pacman-one/wiki/General-Analysis[General Analysis]
