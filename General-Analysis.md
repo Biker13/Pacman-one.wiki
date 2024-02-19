@@ -22,7 +22,6 @@ Sound chip: Custom 3 channel 4-bit WSG
 Video resolution: 256 x 224
 
 ## Original resolution
-
 256 x 224
 
 # History of the game: Original creators, release date, hardware, history of versions, etc.
