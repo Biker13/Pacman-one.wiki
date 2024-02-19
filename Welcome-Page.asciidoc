@@ -6,7 +6,7 @@ Pacman is an arcade game that was presented in the 80’s by Namco. It is one of
 # The students involved (names and GitHub accounts) and their responsibilities.
 Iker Salas Gallardo  Github account: ikersgallardo@gmail.com / iker.Salas@estudiantat.upc.edu
 
-Ana Alcazar Cobo Github account: Ana.alcazar@estudiantat.upc.edu
+Ana Alcazar Cobo Github account: ana.alcazar@estudiantat.upc.edu
 
 # The index of sections (right bar does not count).
 1. https://github.com/Biker13/Pacman-one/wiki/General-Analysis[General Analysis]
