@@ -2,7 +2,7 @@
 
 Pacman is an arcade game that was presented in the 80’s by Namco. It is one of the most populars games even today. From that game we can find a lot of games that are sequels or derivatives of this character. It consists of a Character moving in a maze being followed by four ghosts, the goal is eating all the points in the map, there are megapoints that allow you to scare and eat ghosts for a limited time.
 
-<img src="https://github.com/favicon.ico">
+![](https://i.pinimg.com/originals/15/ce/b5/15ceb576be59fda3d7878cae4b04396b.gif)
 
 # The students involved (names and GitHub accounts) and their responsibilities.
 Iker Salas Gallardo  Github account: ikersgallardo@gmail.com / iker.Salas@estudiantat.upc.edu
