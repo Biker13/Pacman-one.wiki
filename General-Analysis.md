@@ -4,8 +4,11 @@ Pac Man is a labyrinth arcade game.
 
 ## Similar Games
 Lupin III (1980)
+
 Route-16 (1981)
+
 Sindbad Mystery (1983)
+
 Marvin's Maze (1983)
 
 # Technical profile: the hardware (GPU, memory), original resolution, fps, etc.
